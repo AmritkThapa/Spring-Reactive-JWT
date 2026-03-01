@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: spring-webflux-jwt
+
+#jwt:
+#  secret: ${SECRET_KEY}
+
+jwt:
+  secret: 68df8e1f2eecac2e710d417a38703da18be96266e9eabbd3af8a2056c750c630
